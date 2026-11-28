@@ -10,7 +10,7 @@
 - [ ] introduzione quantum game theory e paper fondativi (ad es. Meyer, EWL, ...)
 - [ ] formalismo "quantum information" e proprietà matematiche (q. operators <-> q. strategies)
 - [ ] formulazione classica giochi base e variante quantistica
-- [ ] letto paper di critica al modello EWL -> non effettivo vantaggio quantistico
+- [ ] lettura paper di critica al modello EWL -> non effettivo vantaggio quantistico
 
 ### Incontro con G. Ferrannini per definire più precisamente l'obiettivo della tesi, focalizzandoci su giochi a informazione incompleta e scelta BoS game da implementare
 
