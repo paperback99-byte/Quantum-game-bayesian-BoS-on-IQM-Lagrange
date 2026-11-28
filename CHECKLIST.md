@@ -7,7 +7,7 @@
 ## 1. Paper-review (ottobre 2026) - FASE 1
 
 - [ ] fondamenti della teoria dei giochi quantistica e paper fondativi
-- [ ] formalismo quantum information e proprietà matematiche 
+- [ ] formalismo "quantum information" e proprietà matematiche 
 - [ ] Punto da completare
 
 ## 2. Theoretical Background
