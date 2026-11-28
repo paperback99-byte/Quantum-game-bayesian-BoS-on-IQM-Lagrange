@@ -51,4 +51,5 @@
 ## Note
 
 - la fidelity dello stato GHZ e quindi il gioco 3-players è sicuramente inferiore rispetto allo stato di Bell che serve nel gioco 2-players
-- nel paper di Kaur-Kumar ci sono più variazioni del gioco (ad es. BoS+Chicken, ...), valutare se implementare e analizzare anche questi
+- nel paper di Kaur-Kumar ci sono più variazioni del gioco (ad es. BoS+Chicken, ...), valutare se implementare e analizzare anche queste
+- ...
