@@ -16,6 +16,6 @@ Quantum Game Theory: Quantum Correlations and Strategies on a Real Quantum Compu
 
 ## Timeline
 
-- **Thesis request:** 28/10/2026
-- **Target thesis completion:** 18/02/2027
-- **Target final exam registration:** 25/02/2027
+- **Thesis request:** 28/10/2026 ✅
+- **Target thesis completion:** 18/02/2027 🚩
+- **Target final exam registration:** 25/02/2027 🚩
