@@ -42,7 +42,7 @@
 
 - [ ] poco da spiegare, qui bisogna scrivere
 
-## 6. Conclusioni e revisione finale (ENTRO 18/02/2027) - FASE CONCLUSIVA
+## 6. Conclusioni e revisione finale (entro 18/02/2027) - FASE CONCLUSIVA
 
 - [ ] ...
 
