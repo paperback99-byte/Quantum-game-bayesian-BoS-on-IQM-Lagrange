@@ -33,10 +33,10 @@
 ## 4. Analisi, discussione, considerazioni (dicembre 2026 - gennaio 2027) - FASE 4
 
 - [ ] valutazione differenze tra: teoria vs simulatore ideale vs hardware reale (potrebbe essere interessante soprattutto al variare del grado di entanglement)
-- [ ] valutazione sul numero di shots necessari su Lagrange, robustezza al rumore etc
+- [ ] valutazione sul numero di shots necessari su Lagrange, robustezza al rumore etc.
 - [ ] analisi tipo: RMSD, eventuali variazioni di equilibri, fidelity, error correction(?)
 - [ ] conferma che gli equilibri trovati siano equilibri con SDP(?)
-- [ ] altre considerazioni
+- [ ] altre considerazioni, rimandi ad altri paper, applicazioni, etc.
 
 ## 5. Scrittura tesi (gennaio 2027 - febbraio 2027) - FASE 5
 
