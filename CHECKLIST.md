@@ -40,7 +40,7 @@
 
 ## 5. Scrittura tesi (gennaio 2027 - febbraio 2027) - FASE 5
 
-- [ ] poco da spiegare, bisogna scrivere
+- [ ] poco da spiegare, qui bisogna scrivere
 
 ## 6. Conclusioni e revisione finale (ENTRO 18/02/2027) - FASE CONCLUSIVA
 
