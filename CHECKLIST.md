@@ -8,7 +8,7 @@
 
 - [ ] fondamenti e definizioni teoria dei giochi (equilibri, payoff ecc)
 - [ ] introduzione quantum game theory e paper fondativi (ad es. Meyer, EWL, ...)
-- [ ] formalismo "quantum information" e proprietà matematiche (q. operators - q. strategies)
+- [ ] formalismo "quantum information" e proprietà matematiche (q. operators <-> q. strategies)
 - [ ] formulazione classica giochi base e variante quantistica
 - [ ] letto paper di critica al modello EWL --> non effettivo vantaggio quantistico
 
